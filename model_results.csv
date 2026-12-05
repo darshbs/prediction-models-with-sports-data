@@ -1,0 +1,7 @@
+,MAE,RMSE,R2
+Baseline: training mean,16.093,20.945,-0.005
+Baseline: career average,14.498,19.926,0.091
+Baseline: last-5 average,15.394,21.223,-0.032
+Elastic Net,14.601,19.71,0.11
+XGBoost,14.822,19.958,0.088
+CatBoost,14.539,19.684,0.113
