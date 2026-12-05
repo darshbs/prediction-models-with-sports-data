@@ -1,4 +1,6 @@
-# Cricket Batter Runs Prediction (men's T20 Internationals)
+# Prediction Models with Sports Data
+
+## Cricket Batter Runs Prediction (men's T20 Internationals)
 
 Can we predict how many runs a batter will score in their **next T20 International innings** from their recent form, the venue and the opposition?
 
